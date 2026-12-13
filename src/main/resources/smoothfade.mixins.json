@@ -1,0 +1,23 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "priority": 1500,
+  "package": "smoothfade.mixin",
+  "compatibilityLevel": "JAVA_8",
+  "refmap": "smoothfade.refmap.json",
+  "client": [
+    "ChunkFadeMixin",
+    "ChunkSaveFadeMixin",
+    "GenerationFadeMixin",
+    "GuiScreenAccessFadeMixin",
+    "GuiVideoSettingsFadeMixin",
+    "LightUpdateFadeMixin",
+    "MinecraftFadeMixin",
+    "RenderBlocksFluidFadeMixin",
+    "WorldClientFadeMixin",
+    "WorldFadeMixin",
+    "WorldChunkMemoFadeMixin",
+    "WorldLightBudgetFadeMixin",
+    "WorldLightDedupeFadeMixin"
+  ]
+}

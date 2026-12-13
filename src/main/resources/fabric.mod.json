@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "smoothfade",
+  "version": "${version}",
+  "name": "Smooth Fade",
+  "description": "Smoothly fades block light - b1.7.3 (Fabric).",
+  "authors": [
+    "LiviiYS"
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "mixins": [
+    "smoothfade.mixins.json"
+  ],
+  "entrypoints": {
+    "modloader_recobbled:base_mod": [
+      "smoothfade.ui.SmoothFade"
+    ]
+  },
+  "depends": {
+    "minecraft": "1.0.0-beta.7.3",
+    "java": ">=8"
+  }
+}
